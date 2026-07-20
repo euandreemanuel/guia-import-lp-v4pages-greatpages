@@ -1,0 +1,1308 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Como importar sua Landing Page no GreatPages — V4 Company</title>
+<meta name="description" content="Guia passo a passo para importar a Landing Page gerada pela V4 na sua conta GreatPages, trocando o link e reconfigurando o domínio.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMCAxNyIgZmlsbD0id2hpdGUiPgogIDxwYXRoIGQ9Ik0xMy4wNTUgNi4zNTJMOC42OCAxMC44MTNjLS4wNi4wNjItLjAxNy4xNjYuMDY3LjE2Nmw0LjM4Mi0uMDA2YS4wOTYuMDk2IDAgMDAuMDk2LS4wOTdsLS4wMDYtNC40NTZjMC0uMDg3LS4xMDMtLjEzLS4xNjMtLjA2OHptNS44NjIgNy44OGwtMi42ODcuMDA0YS4wMzUuMDM1IDAgMDAtLjAzNS4wMzVsLjAwNCAyLjg3OWMwIC4wMi0uMDE1LjAzNS0uMDM1LjAzNWwtMy4wMS4wMDRhLjAzNS4wMzUgMCAwMS0uMDM0LS4wMzVsLS4wMDQtMi44NzlhLjAzNS4wMzUgMCAwMC0uMDM0LS4wMzVsLTguNzk2LjAxMmEuMTQxLjE0MSAwIDAxLS4xNC0uMTQybC0uMDAzLTIuNjI0di0uMDA0YS43OTUuNzk1IDAgMDEuMjIzLS41ODhsOC43NTgtOC45MjhhLjAzNS4wMzUgMCAwMS4wMjUtLjAxbDIuODQ2LS4wMDRjLjAwNSAwIC4wMDkuMDAxLjAxNC4wMDNhLjM2Ny4zNjcgMCAwMS4yMTYuMzQ4bC4wMSA4LjY3N2MwIC4wMTkuMDE3LjAzNS4wMzYuMDM1bDIuNjQxLS4wMDRhLjAzNS4wMzUgMCAwMC4wMzUtLjAzNWwtLjAxMS04LjVjLS4wMDItMS4zNjQtMS4xLTIuNDc4LTIuNDQyLTIuNDc2TDQuMTguMDE2YS4wMzUuMDM1IDAgMDAtLjAzNC4wMzZsLjAwOCA2Ljg1NmMwIC4wMzEuMDM3LjA0Ny4wNi4wMjVsNC45OTQtNS4wNjRhLjAzNC4wMzQgMCAwMS4wMjQtLjAxbDIuNjAzLS4wMDNjLjAzIDAgLjA0Ni4wMzcuMDI1LjA2bC04LjExOCA4LjQxYS4wMzQuMDM0IDAgMDEtLjA0OSAwbC0xLjUyOS0xLjU1YS4wMzYuMDM2IDAgMDEtLjAxLS4wMjZMMi4xNDMuMDc0QS4wMzUuMDM1IDAgMDAyLjEwNC4wNEMuOTc2LjE4NS4wODYgMS4xMzEgMCAyLjI5NHY1Ljk3MmwuMDExIDguOWEyLjQ4IDIuNDggMCAwMDEuOTM3IDIuNDI0aDE0Ljk3NGMxLjE1LS4xOTkgMi4wMzQtMS4yMjQgMi4wMzItMi40NDhsLS4wMDMtMi44NzNhLjAzNS4wMzUgMCAwMC0uMDM1LS4wMzZ6Ii8+Cjwvc3ZnPgo=">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wdth,wght@75..100,500;75..100,700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-base: #FF2A1A;
+  --bg-depth: #3B0000;
+  --bg-deep-red: #A10F14;
+  --text-primary: #FFFFFF;
+  --text-muted: rgba(255,255,255,0.72);
+  --accent-gold: #FFD48A;
+  --accent-yellow: #FFF200;
+  --surface-glass: rgba(255,255,255,0.12);
+  --surface-glass-soft: rgba(255,255,255,0.08);
+  --surface-glass-strong: rgba(255,255,255,0.18);
+  --line: rgba(255,255,255,0.14);
+  --safe: #63D471;
+  --care: #FFD166;
+  --danger: #FF8A80;
+  --shadow: 0 18px 50px rgba(18,0,0,0.28);
+  --blur: 18px;
+  --radius-card: 28px;
+  --radius-table: 18px;
+  --radius-pill: 999px;
+  --max: 1180px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'IBM Plex Sans',system-ui,sans-serif;
+  font-weight:500;font-size:16px;line-height:1.7;
+  color:var(--text-primary);
+  background:
+    radial-gradient(circle at 18% 10%,rgba(255,242,0,.22),transparent 24rem),
+    radial-gradient(circle at 88% 18%,rgba(255,212,138,.16),transparent 20rem),
+    linear-gradient(145deg,var(--bg-base) 0%,var(--bg-deep-red) 42%,var(--bg-depth) 100%);
+  background-attachment:fixed;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;z-index:0;
+  background-image:
+    linear-gradient(rgba(255,255,255,.08) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.08) 1px,transparent 1px);
+  background-size:54px 54px;
+  mask-image:linear-gradient(to bottom,black,transparent 78%);
+}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 min(64px,5vw);position:relative;z-index:1}
+h1,h2,h3{font-weight:700;font-stretch:75%;letter-spacing:-.055em;line-height:.95}
+
+.eyebrow{
+  font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent-gold);margin-bottom:16px;
+  display:flex;align-items:center;gap:10px;
+}
+.eyebrow::before{content:'';width:24px;height:2px;background:var(--accent-gold);flex-shrink:0}
+
+.pill{
+  display:inline-flex;align-items:center;gap:6px;
+  background:var(--surface-glass-soft);border:1px solid var(--line);
+  padding:6px 14px;border-radius:var(--radius-pill);
+  font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--text-muted);
+}
+.glass{
+  background:var(--surface-glass);border:1px solid var(--line);
+  border-radius:var(--radius-card);backdrop-filter:blur(var(--blur));
+  -webkit-backdrop-filter:blur(var(--blur));box-shadow:var(--shadow);
+}
+.muted{color:var(--text-muted)}
+.gold{color:var(--accent-gold)}
+.yellow{color:var(--accent-yellow)}
+.safe{color:var(--safe)}
+.care{color:var(--care)}
+.danger{color:var(--danger)}
+
+/* Topbar */
+.topbar{
+  position:sticky;top:0;z-index:50;
+  backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+  background:rgba(59,0,0,.55);border-bottom:1px solid var(--line);
+}
+.topbar-in{
+  max-width:var(--max);margin:0 auto;padding:14px min(64px,5vw);
+  display:flex;align-items:center;justify-content:space-between;gap:20px;
+}
+.brand{display:flex;align-items:center;gap:14px;min-width:0}
+.brand-mark{display:flex;align-items:center;flex-shrink:0}
+.brand-mark svg{display:block;height:28px;width:auto}
+.brand-sep{width:1px;height:22px;background:var(--line);flex-shrink:0}
+.brand-name{
+  font-size:13px;font-weight:700;letter-spacing:.04em;
+  color:var(--text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.nav-cta{
+  background:var(--text-primary);color:var(--bg-depth);
+  font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  padding:10px 22px;border-radius:var(--radius-pill);white-space:nowrap;transition:opacity .2s;
+}
+.nav-cta:hover{opacity:.88}
+
+/* Hero */
+.hero{padding:72px 0 56px;position:relative;z-index:1}
+.hero-h1{
+  font-size:clamp(36px,7vw,68px);line-height:.92;margin-bottom:22px;max-width:16ch;
+}
+.hero-h1 em{font-style:normal;color:var(--accent-yellow)}
+.hero-deck{
+  font-size:17px;font-weight:500;color:var(--text-muted);
+  max-width:52ch;line-height:1.65;margin-bottom:28px;
+}
+.hero-actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.btn-primary{
+  display:inline-flex;align-items:center;
+  background:var(--text-primary);color:var(--bg-depth);
+  font-size:15px;font-weight:700;padding:14px 28px;
+  border-radius:var(--radius-pill);transition:opacity .2s,transform .1s;
+}
+.btn-primary:hover{opacity:.9;transform:translateY(-1px)}
+.btn-ghost{
+  display:inline-flex;align-items:center;
+  background:transparent;color:var(--text-primary);
+  font-size:15px;font-weight:700;padding:14px 28px;
+  border-radius:var(--radius-pill);border:1px solid var(--line);
+  transition:opacity .2s,background .2s;
+}
+.btn-ghost:hover{background:var(--surface-glass-soft)}
+.cta-note{font-size:13px;color:var(--text-muted)}
+
+/* Sections */
+.section{padding:72px 0;position:relative;z-index:1}
+.section-overlay{
+  background:var(--surface-glass-soft);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.section-dark{
+  background:rgba(0,0,0,.22);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.section-head{margin-bottom:36px;max-width:60ch}
+.section-head h2{
+  font-size:clamp(28px,4.5vw,48px);line-height:.98;margin-bottom:14px;
+}
+.section-head p{font-size:15px;color:var(--text-muted);line-height:1.65}
+
+/* Checklist */
+.check-grid{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:16px;
+}
+.check-card{
+  padding:24px 22px;display:flex;flex-direction:column;gap:12px;
+}
+.check-num{
+  width:32px;height:32px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  background:var(--surface-glass-strong);border:1px solid var(--line);
+  font-size:13px;font-weight:700;color:var(--accent-gold);
+}
+.check-card h3{font-size:18px;line-height:1.15;font-stretch:75%}
+.check-card p{font-size:14px;color:var(--text-muted);line-height:1.55}
+
+/* Steps */
+.steps{display:flex;flex-direction:column;gap:18px}
+.step{
+  display:grid;grid-template-columns:72px 1fr;gap:20px;align-items:start;
+  padding:28px 28px 28px 24px;
+}
+.step-n{
+  font-size:clamp(36px,4vw,48px);font-weight:700;font-stretch:75%;
+  letter-spacing:-.06em;line-height:.9;color:var(--accent-yellow);
+}
+.step-body h3{font-size:22px;line-height:1.1;margin-bottom:10px}
+.step-body p{font-size:15px;color:var(--text-muted);line-height:1.6}
+.step-body p + p{margin-top:10px}
+.step-hint{
+  margin-top:14px;padding:12px 16px;border-radius:14px;
+  background:rgba(0,0,0,.22);border:1px solid var(--line);
+  font-size:13px;color:var(--text-muted);line-height:1.5;
+}
+.step-hint strong{color:var(--accent-gold);font-weight:700}
+code,kbd{
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  font-size:.92em;font-weight:700;
+}
+.swap-key{
+  display:inline;color:var(--accent-yellow);font-weight:700;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  font-size:.95em;
+}
+
+/* Before / After */
+.swap-grid{
+  display:grid;grid-template-columns:1fr auto 1fr;gap:16px;align-items:stretch;
+}
+.swap-card{padding:24px;display:flex;flex-direction:column;gap:14px;min-width:0}
+.swap-label{
+  font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent-gold);
+}
+.swap-url{
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  font-size:13px;line-height:1.55;word-break:break-all;
+  padding:16px;border-radius:16px;background:rgba(0,0,0,.28);
+  border:1px solid var(--line);
+}
+.swap-url .host-old{color:var(--danger);text-decoration:line-through;text-decoration-thickness:1.5px}
+.swap-url .host-new{color:var(--accent-yellow)}
+.swap-url .path{color:var(--text-muted)}
+.swap-arrow{
+  display:flex;align-items:center;justify-content:center;
+  font-size:28px;font-weight:700;color:var(--accent-gold);padding:0 4px;
+}
+.swap-note{
+  margin-top:18px;font-size:14px;color:var(--text-muted);line-height:1.55;
+}
+
+/* Callout */
+.callout{
+  padding:28px 28px;border-radius:var(--radius-card);
+  background:rgba(0,0,0,.28);border:1px solid rgba(255,138,128,.45);
+  box-shadow:var(--shadow);
+}
+.callout.care-border{border-color:rgba(255,209,102,.45)}
+.callout h3{font-size:24px;line-height:1.1;margin:8px 0 12px}
+.callout p{font-size:15px;color:var(--text-muted);line-height:1.6}
+.callout p + p{margin-top:10px}
+.domain-list{
+  margin-top:18px;display:flex;flex-direction:column;gap:10px;
+}
+.domain-item{
+  display:flex;gap:12px;align-items:flex-start;
+  font-size:14px;color:var(--text-muted);line-height:1.5;
+}
+.domain-dot{
+  width:7px;height:7px;border-radius:50%;background:var(--accent-gold);
+  flex-shrink:0;margin-top:7px;
+}
+
+/* FAQ */
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:first-child{border-top:1px solid var(--line)}
+.faq summary{
+  display:flex;align-items:baseline;justify-content:space-between;
+  padding:20px 0;font-size:17px;font-weight:700;color:var(--text-primary);
+  cursor:pointer;gap:20px;transition:color .2s;list-style:none;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:hover{color:var(--accent-gold)}
+.faq-icon{font-size:20px;color:var(--accent-gold);flex-shrink:0;transition:transform .3s}
+details[open] .faq-icon{transform:rotate(45deg);color:var(--danger)}
+.faq-body{
+  padding-bottom:22px;font-size:15px;font-weight:500;
+  color:var(--text-muted);line-height:1.75;
+}
+
+/* Footer */
+.footer{
+  padding:48px 0 64px;position:relative;z-index:1;
+  border-top:1px solid var(--line);
+}
+.footer-in{
+  display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;
+  align-items:flex-start;
+}
+.footer p{font-size:13px;color:var(--text-muted);max-width:48ch;line-height:1.55}
+.footer strong{color:var(--text-primary);font-weight:700}
+
+@media (max-width:960px){
+  .check-grid{grid-template-columns:1fr}
+  .swap-grid{grid-template-columns:1fr;gap:12px}
+  .swap-arrow{transform:rotate(90deg);padding:4px 0}
+  .step{grid-template-columns:56px 1fr;padding:22px}
+  .brand-name{max-width:42vw}
+}
+@media (max-width:640px){
+  .hero{padding:48px 0 40px}
+  .section{padding:56px 0}
+  .topbar-in{padding:12px min(24px,5vw)}
+  .wrap{padding:0 min(24px,5vw)}
+}
+
+/* LP catalog */
+.lp-list{display:flex;flex-direction:column;gap:16px}
+.lp-card{padding:0;overflow:hidden}
+.lp-card-head{
+  display:flex;align-items:flex-start;justify-content:space-between;gap:16px;
+  padding:22px 24px 18px;border-bottom:1px solid var(--line);
+}
+.lp-card-meta{min-width:0;display:flex;flex-direction:column;gap:8px}
+.lp-card-index{
+  font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent-gold);
+}
+.lp-card-title{
+  font-size:clamp(20px,2.5vw,26px);line-height:1.1;font-stretch:75%;
+}
+.lp-card-body{padding:20px 24px 24px;display:flex;flex-direction:column;gap:14px}
+.lp-row{display:flex;flex-direction:column;gap:8px}
+.lp-row-label{
+  font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--text-muted);
+}
+.lp-link-bar{
+  display:flex;align-items:stretch;gap:10px;flex-wrap:wrap;
+}
+.lp-link{
+  flex:1;min-width:min(100%,280px);
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  font-size:12px;line-height:1.5;word-break:break-all;
+  padding:12px 14px;border-radius:14px;background:rgba(0,0,0,.28);
+  border:1px solid var(--line);color:var(--text-muted);
+}
+.lp-link.is-ready{color:var(--text-primary);border-color:rgba(255,242,0,.28)}
+.lp-link .host-new{color:var(--accent-yellow)}
+.lp-actions{display:flex;gap:8px;flex-shrink:0}
+.btn-copy,.btn-open{
+  display:inline-flex;align-items:center;justify-content:center;
+  font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  padding:0 16px;border-radius:var(--radius-pill);border:1px solid var(--line);
+  cursor:pointer;transition:opacity .2s,background .2s,color .2s;white-space:nowrap;
+  min-height:42px;font-family:inherit;
+}
+.btn-copy{
+  background:var(--surface-glass-soft);color:var(--text-primary);
+}
+.btn-copy:hover{background:var(--surface-glass-strong)}
+.btn-copy.is-done{color:var(--safe);border-color:rgba(99,212,113,.4)}
+.btn-open{
+  background:var(--text-primary);color:var(--bg-depth);border-color:transparent;
+}
+.btn-open:hover{opacity:.9}
+.lp-note{
+  margin-top:20px;font-size:13px;color:var(--text-muted);line-height:1.55;
+}
+.lp-group{margin-top:40px}
+.lp-group:first-of-type{margin-top:0}
+.lp-group-head{
+  display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid var(--line);
+}
+.lp-group-title{
+  font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--accent-gold);
+}
+.lp-group-count{font-size:12px;color:var(--text-muted);font-weight:500}
+.lp-toc{
+  display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px;
+}
+.lp-toc a{
+  font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  padding:8px 14px;border-radius:var(--radius-pill);
+  background:var(--surface-glass-soft);border:1px solid var(--line);
+  color:var(--text-muted);transition:color .2s,border-color .2s,background .2s;
+}
+.lp-toc a:hover{color:var(--text-primary);border-color:rgba(255,212,138,.4);background:var(--surface-glass)}
+@media (max-width:640px){
+  .lp-card-head{flex-direction:column;align-items:flex-start}
+  .lp-actions{width:100%}
+  .btn-copy,.btn-open{flex:1}
+}
+
+/* LP dropdowns */
+.lp-folds{display:flex;flex-direction:column;gap:12px}
+.lp-fold{padding:0;overflow:hidden}
+.lp-fold > summary{
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:18px 22px;cursor:pointer;list-style:none;
+}
+.lp-fold > summary::-webkit-details-marker{display:none}
+.lp-fold > summary:hover .lp-group-title{color:var(--accent-yellow)}
+.lp-fold-main{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;min-width:0}
+.lp-fold .lp-group-title{margin:0}
+.lp-fold-body{padding:0 16px 18px;display:flex;flex-direction:column;gap:8px}
+.lp-item{
+  border:1px solid var(--line);border-radius:18px;
+  background:rgba(0,0,0,.18);overflow:hidden;
+}
+.lp-item > summary{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:14px 16px;cursor:pointer;list-style:none;
+}
+.lp-item > summary::-webkit-details-marker{display:none}
+.lp-item > summary:hover{color:var(--accent-gold)}
+.lp-item-main{display:flex;align-items:center;gap:12px;min-width:0;flex-wrap:wrap}
+.lp-item-title{font-size:16px;font-weight:700;font-stretch:75%;letter-spacing:-.03em;line-height:1.2}
+.lp-item-side{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.lp-item .lp-card-body{padding:0 16px 16px}
+.lp-item[open] > summary .faq-icon,
+.lp-fold[open] > summary .faq-icon{transform:rotate(45deg);color:var(--danger)}
+</style>
+</head>
+<body>
+
+<header class="topbar" id="mainNav">
+  <div class="topbar-in">
+    <div class="brand">
+      <span class="brand-mark" aria-label="V4 Company">
+        <svg fill="white" width="126" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 77 20" aria-label="V4 Company"><path fill="#fff" d="M33.023 3.575c-2.001.003-3.093 1.21-3.09 3.32l.008 6.858c.003 2.11 1.098 3.315 3.1 3.312 2-.003 3.092-1.21 3.09-3.32l-.009-6.858c-.003-2.11-1.097-3.315-3.099-3.312zm.015 11.606c-.649.001-1.057-.356-1.058-1.298l-.009-7.122c-.001-.942.406-1.3 1.055-1.302.648 0 1.057.357 1.058 1.299l.009 7.122c.001.942-.407 1.3-1.055 1.301zm-6.1-3.176l.002 1.884c.001.942-.406 1.282-1.055 1.283-.648 0-1.056-.338-1.058-1.28l-.009-7.122c-.001-.942.406-1.3 1.055-1.302.648 0 1.057.357 1.058 1.299l.002 1.413 1.927-.002-.002-1.281c-.002-2.11-1.041-3.315-3.043-3.313-2 .003-3.037 1.21-3.034 3.32l.008 6.859c.003 2.11 1.042 3.314 3.043 3.312 2.002-.003 3.038-1.21 3.035-3.32l-.002-1.752-1.927.002zM13.055 6.352L8.68 10.813c-.06.062-.017.166.067.166l4.382-.006a.096.096 0 00.096-.097l-.006-4.456c0-.087-.103-.13-.163-.068zm5.862 7.88l-2.687.004a.035.035 0 00-.035.035l.004 2.879c0 .02-.015.035-.035.035l-3.01.004a.035.035 0 01-.034-.035l-.004-2.879a.035.035 0 00-.034-.035l-8.796.012a.141.141 0 01-.14-.142l-.003-2.624v-.004a.795.795 0 01.223-.588l8.758-8.928a.035.035 0 01.025-.01l2.846-.004c.005 0 .009.001.014.003a.367.367 0 01.216.348l.01 8.677c0 .019.017.035.036.035l2.641-.004a.035.035 0 00.035-.035l-.011-8.5c-.002-1.364-1.1-2.478-2.442-2.476L4.18.016a.035.035 0 00-.034.036l.008 6.856c0 .031.037.047.06.025l4.994-5.064a.034.034 0 01.024-.01l2.603-.003c.03 0 .046.037.025.06l-8.118 8.41a.034.034 0 01-.049 0l-1.529-1.55a.036.036 0 01-.01-.026L2.143.074A.035.035 0 002.104.04C.976.185.086 1.131 0 2.294v5.972l.011 8.9a2.48 2.48 0 001.937 2.424h14.974c1.15-.199 2.034-1.224 2.032-2.448l-.003-2.873a.035.035 0 00-.035-.036zM66.47 3.682l.01 7.895-2.104-7.892-2.557.003.017 13.19 1.834-.003-.012-9.553 2.55 9.55 2.094-.004-.016-13.188-1.816.002zm-23.33.031l-1.378 9.366-1.513-9.362-2.835.003.017 13.19 1.779-.003-.012-9.327 1.532 9.325 1.927-.003 1.396-9.46.012 9.458 1.928-.002-.017-13.19-2.835.005h-.001zm33.133-.043l-1.946.002-1.549 6.013-1.564-6.009-2.131.003 2.587 8.814.005 4.371 2.039-.003-.006-4.37 2.565-8.821zm-20.44.026l-2.058 13.192 1.871-.003.35-2.393 2.501-.003.355 2.392 2.057-.003-2.092-13.186-2.983.004zm.42 9.005l.974-6.67.99 6.668-1.964.002zm-5.793-8.998l-3.002.004.017 13.189 2.038-.003-.006-4.955.964-.002c2.038-.002 3.037-1.153 3.035-3.263l-.003-1.715c-.002-2.11-1.005-3.258-3.043-3.255zm.008 6.35h-.964L49.5 5.589l.964-.001c.648-.001 1.001.3 1.002 1.242l.003 1.978c.001.942-.35 1.245-1 1.245z"/></svg>
+      </span>
+      <span class="brand-sep"></span>
+      <span class="brand-name">Importar LP no GreatPages</span>
+    </div>
+    <a class="nav-cta" href="https://app.greatpages.com.br" target="_blank" rel="noopener noreferrer">Ir para o GreatPages</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">V4 Company · Guia do cliente</div>
+      <h1 class="hero-h1">Como importar sua Landing Page<br><em>no GreatPages</em></h1>
+      <p class="hero-deck">
+        A V4 já gerou os links de importação das suas 18 páginas. Seu trabalho é entrar na conta GreatPages com o Google, trocar uma parte de cada endereço e concluir a importação — depois, só refazer o domínio.
+      </p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="#prerequisitos">Ver como fazer</a>
+        <a class="btn-ghost" href="#lps">Ir aos links</a>
+      </div>
+    </div>
+  </section>
+
+<section class="section section-overlay" id="prerequisitos">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Antes de começar</div>
+        <h2>Três coisas que você precisa ter em mãos.</h2>
+        <p>Sem isso, a importação pode cair na conta errada ou o domínio não fica no ar.</p>
+      </div>
+      <div class="check-grid">
+        <div class="check-card glass">
+          <div class="check-num">01</div>
+          <h3>Conta Google no GreatPages</h3>
+          <p>Entre em <span class="gold">app.greatpages.com.br</span> e faça login com a conta Google da empresa (a mesma que usa no GreatPages).</p>
+        </div>
+        <div class="check-card glass">
+          <div class="check-num">02</div>
+          <h3>Link de import da V4</h3>
+          <p>O link enviado pela equipe começa com <span class="swap-key">builder.mktlab.app/import/…</span> — guarde-o; você só vai trocar o começo.</p>
+        </div>
+        <div class="check-card glass">
+          <div class="check-num">03</div>
+          <h3>Acesso ao domínio</h3>
+          <p>No final, será preciso apontar o DNS no painel onde o domínio da empresa está hospedado (Registro.br, Cloudflare, GoDaddy, etc.).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<section class="section" id="troca">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">A troca obrigatória</div>
+        <h2>Só muda o começo do link.</h2>
+        <p>O restante do endereço — inclusive o código depois de <code>/import/</code> — permanece igual.</p>
+      </div>
+
+      <div class="swap-grid">
+        <div class="swap-card glass">
+          <div class="swap-label">Link que você recebe (V4)</div>
+          <div class="swap-url" aria-label="Exemplo de link V4pages">
+            <span class="host-old">builder.mktlab.app</span><span class="path">/import/dd8f7265b22c47f4a44c6776</span>
+          </div>
+        </div>
+        <div class="swap-arrow" aria-hidden="true">→</div>
+        <div class="swap-card glass">
+          <div class="swap-label">Link que você abre (GreatPages)</div>
+          <div class="swap-url" aria-label="Exemplo de link GreatPages">
+            <span class="host-new">app.greatpages.com.br</span><span class="path">/import/dd8f7265b22c47f4a44c6776</span>
+          </div>
+        </div>
+      </div>
+      <p class="swap-note">
+        Regra única: troque <span class="swap-key">builder.mktlab.app</span> por <span class="swap-key">app.greatpages.com.br</span>. Nada mais.
+      </p>
+    </div>
+  </section>
+
+<section class="section section-dark" id="passos">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Passo a passo</div>
+        <h2>Do login até a página na sua conta.</h2>
+        <p>Siga na ordem. O passo 5 (domínio) é o único que exige ação fora do GreatPages.</p>
+      </div>
+
+      <div class="steps">
+        <article class="step glass">
+          <div class="step-n">01</div>
+          <div class="step-body">
+            <h3>Entre no GreatPages com Google</h3>
+            <p>Abra <a class="gold" href="https://app.greatpages.com.br" target="_blank" rel="noopener noreferrer">app.greatpages.com.br</a> e faça login com a conta Google da empresa. Confirme que você está na conta certa antes de continuar.</p>
+            <div class="step-hint"><strong>Importante:</strong> a importação vai para a conta que estiver logada no navegador no momento em que você abrir o link.</div>
+          </div>
+        </article>
+
+        <article class="step glass">
+          <div class="step-n">02</div>
+          <div class="step-body">
+            <h3>Troque o começo do link</h3>
+            <p>Pegue o link enviado pela V4 e substitua:</p>
+            <p><span class="swap-key">builder.mktlab.app</span> → <span class="swap-key">app.greatpages.com.br</span></p>
+            <p>Mantenha tudo depois de <code>/import/</code> exatamente igual.</p>
+          </div>
+        </article>
+
+        <article class="step glass">
+          <div class="step-n">03</div>
+          <div class="step-body">
+            <h3>Cole o link novo e pressione Enter</h3>
+            <p>Com a sessão do GreatPages já aberta, cole o endereço modificado na barra do navegador e confirme. A exportação/importação para a sua conta inicia automaticamente.</p>
+          </div>
+        </article>
+
+        <article class="step glass">
+          <div class="step-n">04</div>
+          <div class="step-body">
+            <h3>Confira se a LP apareceu</h3>
+            <p>Volte à lista de páginas da sua conta GreatPages e verifique se a Landing Page importada está lá. Se não aparecer, confirme se estava logada na conta correta e tente o link novamente.</p>
+          </div>
+        </article>
+
+        <article class="step glass">
+          <div class="step-n">05</div>
+          <div class="step-body">
+            <h3>Refaça a configuração de domínio</h3>
+            <p>A configuração de domínio <strong class="care">não vem junto</strong> na importação. É preciso configurar o domínio de novo no GreatPages e fazer o apontamento no painel DNS do seu domínio.</p>
+            <p><a class="gold" href="#dominio">Ver detalhes do domínio ↓</a></p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+<section class="section" id="dominio">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Domínio</div>
+        <h2>O único passo fora do GreatPages.</h2>
+        <p>Depois da importação, a página existe na sua conta — mas o endereço customizado precisa ser ligado de novo.</p>
+      </div>
+
+      <div class="callout care-border">
+        <div class="eyebrow" style="margin-bottom:0">Atenção</div>
+        <h3>Domínio não migra automaticamente</h3>
+        <p>Ao importar a LP, o conteúdo e a estrutura vêm para a sua conta. A ligação com o domínio (ex.: <code>lp.seudominio.com.br</code>) precisa ser refeita.</p>
+        <div class="domain-list">
+          <div class="domain-item">
+            <span class="domain-dot"></span>
+            <span>No GreatPages, abra as configurações de domínio da página (ou da conta) e adicione o domínio desejado.</span>
+          </div>
+          <div class="domain-item">
+            <span class="domain-dot"></span>
+            <span>O próprio GreatPages mostra quais registros DNS usar (CNAME, A, etc.). <strong class="gold">Copie exatamente o que a plataforma indicar</strong> — não invente valores.</span>
+          </div>
+          <div class="domain-item">
+            <span class="domain-dot"></span>
+            <span>Entre no painel onde o domínio da empresa está gerenciado (Registro.br, Cloudflare, GoDaddy, Hostinger…) e crie/atualize o apontamento com esses registros.</span>
+          </div>
+          <div class="domain-item">
+            <span class="domain-dot"></span>
+            <span>Aguarde a propagação DNS (pode levar de minutos a algumas horas) e valide se a URL do domínio abre a LP.</span>
+          </div>
+        </div>
+        <p style="margin-top:18px">Se precisar de apoio no apontamento, fale com a equipe V4 — podemos orientar com o que o GreatPages exibir na tela.</p>
+      </div>
+    </div>
+  </section>
+
+  <!--
+    CATÁLOGO DE LPs — 18 páginas em dropdowns por família.
+  -->
+  <section class="section section-overlay" id="lps">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Catálogo · 18 links de importação</div>
+        <h2>Suas Landing Pages para importar.</h2>
+        <p>Abra cada família e depois cada LP para ver os links. Importe uma por uma, sempre logada na conta certa.</p>
+      </div>
+
+      <div class="callout" style="margin-bottom:28px" role="alert">
+        <div class="eyebrow" style="margin-bottom:0">Validade dos links</div>
+        <h3>Os links de importação expiram em 30 dias</h3>
+        <p>Após esse prazo, os endereços deixam de funcionar. Se algum link estiver vencido, solicite novos links à equipe V4 — não tente reutilizar o mesmo código.</p>
+      </div>
+
+      <div class="lp-folds">
+      <details class="lp-fold glass" id="grupo-imoveis">
+        <summary>
+          <span class="lp-fold-main">
+            <span class="lp-group-title">Imóveis judiciais</span>
+            <span class="lp-group-count">4 páginas</span>
+          </span>
+          <span class="faq-icon">+</span>
+        </summary>
+        <div class="lp-fold-body">
+          <details class="lp-item">
+            <summary>
+              <span class="lp-item-main">
+                <span class="lp-card-index">LP 01</span>
+                <span class="lp-item-title">LP Móveis judiciais — V2</span>
+              </span>
+              <span class="lp-item-side">
+                <span class="pill">Captação</span>
+                <span class="faq-icon">+</span>
+              </span>
+            </summary>
+            <div class="lp-card-body">
+              <div class="lp-row">
+                <span class="lp-row-label">Link recebido (V4) · referência</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link">https://builder.mktlab.app/import/dd8f7265b22c47f4a44c6776</div>
+                </div>
+              </div>
+              <div class="lp-row">
+                <span class="lp-row-label">Link para abrir no GreatPages · use este</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link is-ready">
+                    <span class="host-new">https://app.greatpages.com.br</span>/import/dd8f7265b22c47f4a44c6776
+                  </div>
+                  <div class="lp-actions">
+                    <button type="button" class="btn-copy" data-copy="https://app.greatpages.com.br/import/dd8f7265b22c47f4a44c6776">Copiar</button>
+                    <a class="btn-open" href="https://app.greatpages.com.br/import/dd8f7265b22c47f4a44c6776" target="_blank" rel="noopener noreferrer">Abrir</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </details>
+          <details class="lp-item">
+            <summary>
+              <span class="lp-item-main">
+                <span class="lp-card-index">LP 02</span>
+                <span class="lp-item-title">Imóveis judiciais 3</span>
+              </span>
+              <span class="lp-item-side">
+                <span class="pill">Captação</span>
+                <span class="faq-icon">+</span>
+              </span>
+            </summary>
+            <div class="lp-card-body">
+              <div class="lp-row">
+                <span class="lp-row-label">Link recebido (V4) · referência</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link">https://builder.mktlab.app/import/4514dd22fbca4b5f943be061</div>
+                </div>
+              </div>
+              <div class="lp-row">
+                <span class="lp-row-label">Link para abrir no GreatPages · use este</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link is-ready">
+                    <span class="host-new">https://app.greatpages.com.br</span>/import/4514dd22fbca4b5f943be061
+                  </div>
+                  <div class="lp-actions">
+                    <button type="button" class="btn-copy" data-copy="https://app.greatpages.com.br/import/4514dd22fbca4b5f943be061">Copiar</button>
+                    <a class="btn-open" href="https://app.greatpages.com.br/import/4514dd22fbca4b5f943be061" target="_blank" rel="noopener noreferrer">Abrir</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </details>
+          <details class="lp-item">
+            <summary>
+              <span class="lp-item-main">
+                <span class="lp-card-index">LP 03</span>
+                <span class="lp-item-title">Obrigado Imóveis judiciais</span>
+              </span>
+              <span class="lp-item-side">
+                <span class="pill">Obrigado</span>
+                <span class="faq-icon">+</span>
+              </span>
+            </summary>
+            <div class="lp-card-body">
+              <div class="lp-row">
+                <span class="lp-row-label">Link recebido (V4) · referência</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link">https://builder.mktlab.app/import/2b45b8de420843f6acd3b4c8</div>
+                </div>
+              </div>
+              <div class="lp-row">
+                <span class="lp-row-label">Link para abrir no GreatPages · use este</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link is-ready">
+                    <span class="host-new">https://app.greatpages.com.br</span>/import/2b45b8de420843f6acd3b4c8
+                  </div>
+                  <div class="lp-actions">
+                    <button type="button" class="btn-copy" data-copy="https://app.greatpages.com.br/import/2b45b8de420843f6acd3b4c8">Copiar</button>
+                    <a class="btn-open" href="https://app.greatpages.com.br/import/2b45b8de420843f6acd3b4c8" target="_blank" rel="noopener noreferrer">Abrir</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </details>
+          <details class="lp-item">
+            <summary>
+              <span class="lp-item-main">
+                <span class="lp-card-index">LP 04</span>
+                <span class="lp-item-title">Obrigado Imóveis judiciais 2</span>
+              </span>
+              <span class="lp-item-side">
+                <span class="pill">Obrigado</span>
+                <span class="faq-icon">+</span>
+              </span>
+            </summary>
+            <div class="lp-card-body">
+              <div class="lp-row">
+                <span class="lp-row-label">Link recebido (V4) · referência</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link">https://builder.mktlab.app/import/bb25346838844e919bc3b75e</div>
+                </div>
+              </div>
+              <div class="lp-row">
+                <span class="lp-row-label">Link para abrir no GreatPages · use este</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link is-ready">
+                    <span class="host-new">https://app.greatpages.com.br</span>/import/bb25346838844e919bc3b75e
+                  </div>
+                  <div class="lp-actions">
+                    <button type="button" class="btn-copy" data-copy="https://app.greatpages.com.br/import/bb25346838844e919bc3b75e">Copiar</button>
+                    <a class="btn-open" href="https://app.greatpages.com.br/import/bb25346838844e919bc3b75e" target="_blank" rel="noopener noreferrer">Abrir</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </details>
+        </div>
+      </details>
+      <details class="lp-fold glass" id="grupo-bradesco">
+        <summary>
+          <span class="lp-fold-main">
+            <span class="lp-group-title">Bradesco</span>
+            <span class="lp-group-count">3 páginas</span>
+          </span>
+          <span class="faq-icon">+</span>
+        </summary>
+        <div class="lp-fold-body">
+          <details class="lp-item">
+            <summary>
+              <span class="lp-item-main">
+                <span class="lp-card-index">LP 05</span>
+                <span class="lp-item-title">Captação Bradesco</span>
+              </span>
+              <span class="lp-item-side">
+                <span class="pill">Captação</span>
+                <span class="faq-icon">+</span>
+              </span>
+            </summary>
+            <div class="lp-card-body">
+              <div class="lp-row">
+                <span class="lp-row-label">Link recebido (V4) · referência</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link">https://builder.mktlab.app/import/a44be290ff2643c3839cb691</div>
+                </div>
+              </div>
+              <div class="lp-row">
+                <span class="lp-row-label">Link para abrir no GreatPages · use este</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link is-ready">
+                    <span class="host-new">https://app.greatpages.com.br</span>/import/a44be290ff2643c3839cb691
+                  </div>
+                  <div class="lp-actions">
+                    <button type="button" class="btn-copy" data-copy="https://app.greatpages.com.br/import/a44be290ff2643c3839cb691">Copiar</button>
+                    <a class="btn-open" href="https://app.greatpages.com.br/import/a44be290ff2643c3839cb691" target="_blank" rel="noopener noreferrer">Abrir</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </details>
+          <details class="lp-item">
+            <summary>
+              <span class="lp-item-main">
+                <span class="lp-card-index">LP 06</span>
+                <span class="lp-item-title">Obrigado Bradesco</span>
+              </span>
+              <span class="lp-item-side">
+                <span class="pill">Obrigado</span>
+                <span class="faq-icon">+</span>
+              </span>
+            </summary>
+            <div class="lp-card-body">
+              <div class="lp-row">
+                <span class="lp-row-label">Link recebido (V4) · referência</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link">https://builder.mktlab.app/import/2422bfc7f9664ef3b75b10f8</div>
+                </div>
+              </div>
+              <div class="lp-row">
+                <span class="lp-row-label">Link para abrir no GreatPages · use este</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link is-ready">
+                    <span class="host-new">https://app.greatpages.com.br</span>/import/2422bfc7f9664ef3b75b10f8
+                  </div>
+                  <div class="lp-actions">
+                    <button type="button" class="btn-copy" data-copy="https://app.greatpages.com.br/import/2422bfc7f9664ef3b75b10f8">Copiar</button>
+                    <a class="btn-open" href="https://app.greatpages.com.br/import/2422bfc7f9664ef3b75b10f8" target="_blank" rel="noopener noreferrer">Abrir</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </details>
+          <details class="lp-item">
+            <summary>
+              <span class="lp-item-main">
+                <span class="lp-card-index">LP 07</span>
+                <span class="lp-item-title">Obrigado Bradesco 2</span>
+              </span>
+              <span class="lp-item-side">
+                <span class="pill">Obrigado</span>
+                <span class="faq-icon">+</span>
+              </span>
+            </summary>
+            <div class="lp-card-body">
+              <div class="lp-row">
+                <span class="lp-row-label">Link recebido (V4) · referência</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link">https://builder.mktlab.app/import/86669e1efefb48a59d2bba44</div>
+                </div>
+              </div>
+              <div class="lp-row">
+                <span class="lp-row-label">Link para abrir no GreatPages · use este</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link is-ready">
+                    <span class="host-new">https://app.greatpages.com.br</span>/import/86669e1efefb48a59d2bba44
+                  </div>
+                  <div class="lp-actions">
+                    <button type="button" class="btn-copy" data-copy="https://app.greatpages.com.br/import/86669e1efefb48a59d2bba44">Copiar</button>
+                    <a class="btn-open" href="https://app.greatpages.com.br/import/86669e1efefb48a59d2bba44" target="_blank" rel="noopener noreferrer">Abrir</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </details>
+        </div>
+      </details>
+      <details class="lp-fold glass" id="grupo-itau">
+        <summary>
+          <span class="lp-fold-main">
+            <span class="lp-group-title">Itaú</span>
+            <span class="lp-group-count">3 páginas</span>
+          </span>
+          <span class="faq-icon">+</span>
+        </summary>
+        <div class="lp-fold-body">
+          <details class="lp-item">
+            <summary>
+              <span class="lp-item-main">
+                <span class="lp-card-index">LP 08</span>
+                <span class="lp-item-title">Captação Itaú</span>
+              </span>
+              <span class="lp-item-side">
+                <span class="pill">Captação</span>
+                <span class="faq-icon">+</span>
+              </span>
+            </summary>
+            <div class="lp-card-body">
+              <div class="lp-row">
+                <span class="lp-row-label">Link recebido (V4) · referência</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link">https://builder.mktlab.app/import/f452f40eb1d14c9fa2d69c5c</div>
+                </div>
+              </div>
+              <div class="lp-row">
+                <span class="lp-row-label">Link para abrir no GreatPages · use este</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link is-ready">
+                    <span class="host-new">https://app.greatpages.com.br</span>/import/f452f40eb1d14c9fa2d69c5c
+                  </div>
+                  <div class="lp-actions">
+                    <button type="button" class="btn-copy" data-copy="https://app.greatpages.com.br/import/f452f40eb1d14c9fa2d69c5c">Copiar</button>
+                    <a class="btn-open" href="https://app.greatpages.com.br/import/f452f40eb1d14c9fa2d69c5c" target="_blank" rel="noopener noreferrer">Abrir</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </details>
+          <details class="lp-item">
+            <summary>
+              <span class="lp-item-main">
+                <span class="lp-card-index">LP 09</span>
+                <span class="lp-item-title">Obrigado Itaú</span>
+              </span>
+              <span class="lp-item-side">
+                <span class="pill">Obrigado</span>
+                <span class="faq-icon">+</span>
+              </span>
+            </summary>
+            <div class="lp-card-body">
+              <div class="lp-row">
+                <span class="lp-row-label">Link recebido (V4) · referência</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link">https://builder.mktlab.app/import/063e04a6ea92462f8f2e20f1</div>
+                </div>
+              </div>
+              <div class="lp-row">
+                <span class="lp-row-label">Link para abrir no GreatPages · use este</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link is-ready">
+                    <span class="host-new">https://app.greatpages.com.br</span>/import/063e04a6ea92462f8f2e20f1
+                  </div>
+                  <div class="lp-actions">
+                    <button type="button" class="btn-copy" data-copy="https://app.greatpages.com.br/import/063e04a6ea92462f8f2e20f1">Copiar</button>
+                    <a class="btn-open" href="https://app.greatpages.com.br/import/063e04a6ea92462f8f2e20f1" target="_blank" rel="noopener noreferrer">Abrir</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </details>
+          <details class="lp-item">
+            <summary>
+              <span class="lp-item-main">
+                <span class="lp-card-index">LP 10</span>
+                <span class="lp-item-title">Obrigado Itaú 2</span>
+              </span>
+              <span class="lp-item-side">
+                <span class="pill">Obrigado</span>
+                <span class="faq-icon">+</span>
+              </span>
+            </summary>
+            <div class="lp-card-body">
+              <div class="lp-row">
+                <span class="lp-row-label">Link recebido (V4) · referência</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link">https://builder.mktlab.app/import/944ea49056bb4b21b20ec99e</div>
+                </div>
+              </div>
+              <div class="lp-row">
+                <span class="lp-row-label">Link para abrir no GreatPages · use este</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link is-ready">
+                    <span class="host-new">https://app.greatpages.com.br</span>/import/944ea49056bb4b21b20ec99e
+                  </div>
+                  <div class="lp-actions">
+                    <button type="button" class="btn-copy" data-copy="https://app.greatpages.com.br/import/944ea49056bb4b21b20ec99e">Copiar</button>
+                    <a class="btn-open" href="https://app.greatpages.com.br/import/944ea49056bb4b21b20ec99e" target="_blank" rel="noopener noreferrer">Abrir</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </details>
+        </div>
+      </details>
+      <details class="lp-fold glass" id="grupo-santander">
+        <summary>
+          <span class="lp-fold-main">
+            <span class="lp-group-title">Santander</span>
+            <span class="lp-group-count">6 páginas</span>
+          </span>
+          <span class="faq-icon">+</span>
+        </summary>
+        <div class="lp-fold-body">
+          <details class="lp-item">
+            <summary>
+              <span class="lp-item-main">
+                <span class="lp-card-index">LP 11</span>
+                <span class="lp-item-title">Captação Santander</span>
+              </span>
+              <span class="lp-item-side">
+                <span class="pill">Captação</span>
+                <span class="faq-icon">+</span>
+              </span>
+            </summary>
+            <div class="lp-card-body">
+              <div class="lp-row">
+                <span class="lp-row-label">Link recebido (V4) · referência</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link">https://builder.mktlab.app/import/9333e2a82f504cfea567a4d7</div>
+                </div>
+              </div>
+              <div class="lp-row">
+                <span class="lp-row-label">Link para abrir no GreatPages · use este</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link is-ready">
+                    <span class="host-new">https://app.greatpages.com.br</span>/import/9333e2a82f504cfea567a4d7
+                  </div>
+                  <div class="lp-actions">
+                    <button type="button" class="btn-copy" data-copy="https://app.greatpages.com.br/import/9333e2a82f504cfea567a4d7">Copiar</button>
+                    <a class="btn-open" href="https://app.greatpages.com.br/import/9333e2a82f504cfea567a4d7" target="_blank" rel="noopener noreferrer">Abrir</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </details>
+          <details class="lp-item">
+            <summary>
+              <span class="lp-item-main">
+                <span class="lp-card-index">LP 12</span>
+                <span class="lp-item-title">Captação Santander antigo</span>
+              </span>
+              <span class="lp-item-side">
+                <span class="pill">Captação</span>
+                <span class="faq-icon">+</span>
+              </span>
+            </summary>
+            <div class="lp-card-body">
+              <div class="lp-row">
+                <span class="lp-row-label">Link recebido (V4) · referência</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link">https://builder.mktlab.app/import/6a95a0efab85465087feec94</div>
+                </div>
+              </div>
+              <div class="lp-row">
+                <span class="lp-row-label">Link para abrir no GreatPages · use este</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link is-ready">
+                    <span class="host-new">https://app.greatpages.com.br</span>/import/6a95a0efab85465087feec94
+                  </div>
+                  <div class="lp-actions">
+                    <button type="button" class="btn-copy" data-copy="https://app.greatpages.com.br/import/6a95a0efab85465087feec94">Copiar</button>
+                    <a class="btn-open" href="https://app.greatpages.com.br/import/6a95a0efab85465087feec94" target="_blank" rel="noopener noreferrer">Abrir</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </details>
+          <details class="lp-item">
+            <summary>
+              <span class="lp-item-main">
+                <span class="lp-card-index">LP 13</span>
+                <span class="lp-item-title">Feirão Santander</span>
+              </span>
+              <span class="lp-item-side">
+                <span class="pill">Captação</span>
+                <span class="faq-icon">+</span>
+              </span>
+            </summary>
+            <div class="lp-card-body">
+              <div class="lp-row">
+                <span class="lp-row-label">Link recebido (V4) · referência</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link">https://builder.mktlab.app/import/c4a4c7ba56ff4a89a6123bbc</div>
+                </div>
+              </div>
+              <div class="lp-row">
+                <span class="lp-row-label">Link para abrir no GreatPages · use este</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link is-ready">
+                    <span class="host-new">https://app.greatpages.com.br</span>/import/c4a4c7ba56ff4a89a6123bbc
+                  </div>
+                  <div class="lp-actions">
+                    <button type="button" class="btn-copy" data-copy="https://app.greatpages.com.br/import/c4a4c7ba56ff4a89a6123bbc">Copiar</button>
+                    <a class="btn-open" href="https://app.greatpages.com.br/import/c4a4c7ba56ff4a89a6123bbc" target="_blank" rel="noopener noreferrer">Abrir</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </details>
+          <details class="lp-item">
+            <summary>
+              <span class="lp-item-main">
+                <span class="lp-card-index">LP 14</span>
+                <span class="lp-item-title">Obrigado Santander</span>
+              </span>
+              <span class="lp-item-side">
+                <span class="pill">Obrigado</span>
+                <span class="faq-icon">+</span>
+              </span>
+            </summary>
+            <div class="lp-card-body">
+              <div class="lp-row">
+                <span class="lp-row-label">Link recebido (V4) · referência</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link">https://builder.mktlab.app/import/8fbc6f34671f41d5a8551e37</div>
+                </div>
+              </div>
+              <div class="lp-row">
+                <span class="lp-row-label">Link para abrir no GreatPages · use este</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link is-ready">
+                    <span class="host-new">https://app.greatpages.com.br</span>/import/8fbc6f34671f41d5a8551e37
+                  </div>
+                  <div class="lp-actions">
+                    <button type="button" class="btn-copy" data-copy="https://app.greatpages.com.br/import/8fbc6f34671f41d5a8551e37">Copiar</button>
+                    <a class="btn-open" href="https://app.greatpages.com.br/import/8fbc6f34671f41d5a8551e37" target="_blank" rel="noopener noreferrer">Abrir</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </details>
+          <details class="lp-item">
+            <summary>
+              <span class="lp-item-main">
+                <span class="lp-card-index">LP 15</span>
+                <span class="lp-item-title">Obrigado Santander 2</span>
+              </span>
+              <span class="lp-item-side">
+                <span class="pill">Obrigado</span>
+                <span class="faq-icon">+</span>
+              </span>
+            </summary>
+            <div class="lp-card-body">
+              <div class="lp-row">
+                <span class="lp-row-label">Link recebido (V4) · referência</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link">https://builder.mktlab.app/import/c5fdbbfdc15d4868a5390803</div>
+                </div>
+              </div>
+              <div class="lp-row">
+                <span class="lp-row-label">Link para abrir no GreatPages · use este</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link is-ready">
+                    <span class="host-new">https://app.greatpages.com.br</span>/import/c5fdbbfdc15d4868a5390803
+                  </div>
+                  <div class="lp-actions">
+                    <button type="button" class="btn-copy" data-copy="https://app.greatpages.com.br/import/c5fdbbfdc15d4868a5390803">Copiar</button>
+                    <a class="btn-open" href="https://app.greatpages.com.br/import/c5fdbbfdc15d4868a5390803" target="_blank" rel="noopener noreferrer">Abrir</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </details>
+          <details class="lp-item">
+            <summary>
+              <span class="lp-item-main">
+                <span class="lp-card-index">LP 16</span>
+                <span class="lp-item-title">Obrigado Santander 3</span>
+              </span>
+              <span class="lp-item-side">
+                <span class="pill">Obrigado</span>
+                <span class="faq-icon">+</span>
+              </span>
+            </summary>
+            <div class="lp-card-body">
+              <div class="lp-row">
+                <span class="lp-row-label">Link recebido (V4) · referência</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link">https://builder.mktlab.app/import/3463c95b78f94fdba83b8c8e</div>
+                </div>
+              </div>
+              <div class="lp-row">
+                <span class="lp-row-label">Link para abrir no GreatPages · use este</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link is-ready">
+                    <span class="host-new">https://app.greatpages.com.br</span>/import/3463c95b78f94fdba83b8c8e
+                  </div>
+                  <div class="lp-actions">
+                    <button type="button" class="btn-copy" data-copy="https://app.greatpages.com.br/import/3463c95b78f94fdba83b8c8e">Copiar</button>
+                    <a class="btn-open" href="https://app.greatpages.com.br/import/3463c95b78f94fdba83b8c8e" target="_blank" rel="noopener noreferrer">Abrir</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </details>
+        </div>
+      </details>
+      <details class="lp-fold glass" id="grupo-ml">
+        <summary>
+          <span class="lp-fold-main">
+            <span class="lp-group-title">ML 32542</span>
+            <span class="lp-group-count">2 páginas</span>
+          </span>
+          <span class="faq-icon">+</span>
+        </summary>
+        <div class="lp-fold-body">
+          <details class="lp-item">
+            <summary>
+              <span class="lp-item-main">
+                <span class="lp-card-index">LP 17</span>
+                <span class="lp-item-title">ML32542</span>
+              </span>
+              <span class="lp-item-side">
+                <span class="pill">Captação</span>
+                <span class="faq-icon">+</span>
+              </span>
+            </summary>
+            <div class="lp-card-body">
+              <div class="lp-row">
+                <span class="lp-row-label">Link recebido (V4) · referência</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link">https://builder.mktlab.app/import/64d81089d28c4033a2eadc24</div>
+                </div>
+              </div>
+              <div class="lp-row">
+                <span class="lp-row-label">Link para abrir no GreatPages · use este</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link is-ready">
+                    <span class="host-new">https://app.greatpages.com.br</span>/import/64d81089d28c4033a2eadc24
+                  </div>
+                  <div class="lp-actions">
+                    <button type="button" class="btn-copy" data-copy="https://app.greatpages.com.br/import/64d81089d28c4033a2eadc24">Copiar</button>
+                    <a class="btn-open" href="https://app.greatpages.com.br/import/64d81089d28c4033a2eadc24" target="_blank" rel="noopener noreferrer">Abrir</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </details>
+          <details class="lp-item">
+            <summary>
+              <span class="lp-item-main">
+                <span class="lp-card-index">LP 18</span>
+                <span class="lp-item-title">Obrigado ML 32542</span>
+              </span>
+              <span class="lp-item-side">
+                <span class="pill">Obrigado</span>
+                <span class="faq-icon">+</span>
+              </span>
+            </summary>
+            <div class="lp-card-body">
+              <div class="lp-row">
+                <span class="lp-row-label">Link recebido (V4) · referência</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link">https://builder.mktlab.app/import/4025b9f5d714429482d1a294</div>
+                </div>
+              </div>
+              <div class="lp-row">
+                <span class="lp-row-label">Link para abrir no GreatPages · use este</span>
+                <div class="lp-link-bar">
+                  <div class="lp-link is-ready">
+                    <span class="host-new">https://app.greatpages.com.br</span>/import/4025b9f5d714429482d1a294
+                  </div>
+                  <div class="lp-actions">
+                    <button type="button" class="btn-copy" data-copy="https://app.greatpages.com.br/import/4025b9f5d714429482d1a294">Copiar</button>
+                    <a class="btn-open" href="https://app.greatpages.com.br/import/4025b9f5d714429482d1a294" target="_blank" rel="noopener noreferrer">Abrir</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </details>
+        </div>
+      </details>
+      </div>
+      <p class="lp-note">Para cada LP: copie ou abra o link <strong class="gold">GreatPages</strong> (amarelo), com a sessão já logada. Depois da importação, configure o domínio de cada página.</p>
+    </div>
+  </section>
+
+<section class="section section-dark" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Dúvidas frequentes</div>
+        <h2>O que costuma travar.</h2>
+      </div>
+
+      <div class="faq">
+        <details>
+          <summary>Abri o link com builder.mktlab.app e não funcionou<span class="faq-icon">+</span></summary>
+          <div class="faq-body">Esse endereço é interno da V4. Sem trocar para <span class="swap-key">app.greatpages.com.br</span>, a importação não entra na sua conta GreatPages. Faça a substituição e abra o link novo já logada.</div>
+        </details>
+        <details>
+          <summary>Preciso estar logada antes de abrir o link?<span class="faq-icon">+</span></summary>
+          <div class="faq-body">Sim. Entre em app.greatpages.com.br com o Google da empresa primeiro. Se abrir o link de import sem sessão ativa, a página pode pedir login ou cair em outro fluxo — o ideal é já estar autenticada.</div>
+        </details>
+        <details>
+          <summary>Usei o Google pessoal por engano. E agora?<span class="faq-icon">+</span></summary>
+          <div class="faq-body">A LP pode ter ido para a conta pessoal. Saia dessa conta, entre com o Google da empresa e abra novamente o link já convertido (app.greatpages.com.br/import/…). Avise a V4 se a página tiver ficado na conta errada.</div>
+        </details>
+        <details>
+          <summary>A LP importou, mas a URL ainda é genérica<span class="faq-icon">+</span></summary>
+          <div class="faq-body">Isso é esperado até o passo do domínio. A importação traz a página; o domínio customizado é configurado depois, no GreatPages + DNS do seu provedor. Veja a seção <a class="gold" href="#dominio">Domínio</a>.</div>
+        </details>
+        <details>
+          <summary>Posso editar o ID depois de /import/?<span class="faq-icon">+</span></summary>
+          <div class="faq-body">Não. O código após <code>/import/</code> identifica a página. Altere apenas o host (<span class="swap-key">builder.mktlab.app</span> → <span class="swap-key">app.greatpages.com.br</span>).</div>
+        </details>
+        <details>
+          <summary>O link abriu, mas diz que expirou ou não funciona mais<span class="faq-icon">+</span></summary>
+          <div class="faq-body">Os links de importação valem por <strong class="care">30 dias</strong>. Depois disso, peça novos links à equipe V4. Não há como “renovar” o mesmo endereço — é gerado um link novo.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <div>
+      <p><strong>V4 Company · Colli &amp; Co</strong></p>
+      <p>Guia de importação V4pages → GreatPages. Se o link de import não chegar ou o domínio não validar, fale com seu contato na V4.</p>
+    </div>
+    <a class="btn-primary" href="https://app.greatpages.com.br" target="_blank" rel="noopener noreferrer">Abrir GreatPages</a>
+  </div>
+</footer>
+
+<script>
+(function () {
+  document.querySelectorAll('[data-copy]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var text = btn.getAttribute('data-copy') || '';
+      if (!text) return;
+      function done() {
+        var prev = btn.textContent;
+        btn.textContent = 'Copiado';
+        btn.classList.add('is-done');
+        setTimeout(function () {
+          btn.textContent = prev;
+          btn.classList.remove('is-done');
+        }, 1600);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done).catch(function () {
+          window.prompt('Copie o link:', text);
+        });
+      } else {
+        window.prompt('Copie o link:', text);
+      }
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
